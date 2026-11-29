@@ -1,6 +1,6 @@
 # 📸 Kits de Instagram listos para copiar · ABM Estudio Contable
 
-> **Última actualización automática:** 28/11/2026 (19:02 UTC)  
+> **Última actualización automática:** 28/11/2026 (02:24 UTC)  
 > **Cuenta:** @abm.estudiocontable · **WhatsApp:** +54 11 6817 2147 · **Web:** https://estudiocontableabm.com.ar  
 > **Cómo usar este archivo:** Abrilo desde GitHub (en PC o celular) y tocá el ícono **Copiar** arriba a la derecha de cada bloque para pasarlo directo a Canva o Instagram.
 
