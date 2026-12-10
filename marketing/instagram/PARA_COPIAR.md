@@ -1,11 +1,103 @@
 # 📸 Kits de Instagram listos para copiar · ABM Estudio Contable
 
-> **Última actualización automática:** 08/12/2026 (22:30 UTC)  
+> **Última actualización automática:** 09/12/2026 (01:38 UTC)  
 > **Cuenta:** @abm.estudiocontable · **WhatsApp:** +54 11 6817 2147 · **Web:** https://estudiocontableabm.com.ar  
 > **Cómo usar este archivo:** Abrilo desde GitHub (en PC o celular) y tocá el ícono **Copiar** arriba a la derecha de cada bloque para pasarlo directo a Canva o Instagram.
 
 ---
-## 1. Fondo de Asistencia Laboral: Cómo deberán declarar los empleadores desde el período diciembre de 2026
+## 1. Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación
+- **Categoría:** Impuestos · **Publicada en la web:** 09/12/2026 · **Fuente:** ARCA (09/12/2026)
+- **Nota web:** https://estudiocontableabm.com.ar/novedades/f6af644e2ad9394ecec84cff
+- **Generado por:** ABM Instagram Kit
+
+### Carrusel de 5 placas (para Canva · 1080 × 1350)
+
+**Placa 1 — Guía ARCA**
+```text
+Más herramientas para que los exportadores utilicen reintegros…
+
+Novedad en impuestos: qué tenés que saber y qué revisar.
+
+Deslizá para ver qué revisar →
+```
+
+**Placa 2 — Alcance**
+```text
+¿A quiénes alcanza?
+
+Resulta de interés para personas humanas, responsables inscriptos y pymes que deban evaluar el impacto en sus declaraciones juradas, regímenes de información o vencimientos.
+
+Área: Impuestos
+```
+
+**Placa 3 — Qué cambió**
+```text
+Puntos clave de la novedad
+
+De acuerdo con la publicación de referencia (Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación), se informaron novedades vinculadas con impuestos: A partir del 11 de enero podrán usarse beneficios de exportación y recuperos de IVA para pagar…
+
+Fuente: ARCA (09/12/2026).
+```
+
+**Placa 4 — Qué revisar**
+```text
+3 pasos antes de consultar
+
+1. Confirmá si el régimen o formulario alcanza a tu inscripción actual en ARCA.
+2. Reuní tus comprobantes, presentaciones anteriores y notificaciones recibidas.
+3. Chequeá las fechas de vigencia o adhesión antes del próximo vencimiento.
+
+No compartas clave fiscal por DM.
+```
+
+**Placa 5 — ABM Estudio Contable**
+```text
+¿Querés revisar tu caso?
+
+Atención directa con la Cra. Alejandra Mayta.
+Escribinos por DM o por WhatsApp al +54 11 6817 2147.
+
+Guardá este post · @abm.estudiocontable
+```
+
+### Epígrafe completo (listo para pegar en Instagram)
+```text
+Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación
+
+De acuerdo con la publicación de referencia (Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación), se informaron novedades vinculadas con impuestos: A partir del 11 de enero podrán usarse beneficios de exportación y recuperos de IVA para pagar…
+
+¿A quién le sirve? Resulta de interés para personas humanas, responsables inscriptos y pymes que deban evaluar el impacto en sus declaraciones juradas, regímenes de información o vencimientos.
+
+Si querés revisar cómo se aplica a tu actividad, escribinos por DM o por WhatsApp al +54 11 6817 2147. Atención directa de la Cra. Alejandra Mayta en CABA.
+Podés leer la nota completa desde el enlace de nuestra biografía o pedirnos el link por mensaje.
+
+Fuente consultada: ARCA (09/12/2026). Nota informativa general; cada situación se evalúa en consulta.
+
+#ImpuestosArgentina #ARCA #AsesoramientoFiscal #EstudioContable #ABMEstudioContable #ParquePatricios
+```
+
+### Historia (Story) + Enlace con UTM
+```text
+📌 Más herramientas para que los exportadores utilicen reintegros…
+Novedad en impuestos: qué tenés que saber y qué revisar.
+
+Leé la nota completa en nuestra web 👇
+
+Sticker de enlace ("Leer nota en ABM"):
+https://estudiocontableabm.com.ar/novedades/f6af644e2ad9394ecec84cff?utm_source=instagram&utm_medium=story&utm_campaign=novedades_abm&utm_content=noticia_f6af644e2a
+```
+
+### Texto alternativo (Accesibilidad) y Respuesta rápida DM
+```text
+ALT: Carrusel de 5 placas de ABM Estudio Contable sobre "Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación": alcance para resulta de interés para personas humanas, responsables inscriptos y pymes que deban evaluar el impacto en sus declaraciones juradas, regímenes de información o vencimientos, resumen de la novedad, checklist de revisión y contacto directo.
+
+Respuesta rápida DM/WhatsApp:
+Hola, gracias por tu mensaje. Contanos cuál es tu condición frente a ARCA y qué presentación o comunicación necesitás revisar para evaluar tu caso.
+```
+
+---
+
+## 2. Fondo de Asistencia Laboral: Cómo deberán declarar los empleadores desde el período diciembre de 2026
 - **Categoría:** Sueldos · **Publicada en la web:** 02/12/2026 · **Fuente:** ARCA (01/12/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/1b6874c62488ac56f8788d62
 - **Generado por:** ABM Instagram Kit
@@ -97,7 +189,7 @@ Hola, gracias por escribir a ABM. Contanos cuántas personas tenés registradas 
 
 ---
 
-## 2. La UIF reglamentó el nuevo régimen de Inocencia Fiscal
+## 3. La UIF reglamentó el nuevo régimen de Inocencia Fiscal
 - **Categoría:** Impuestos · **Publicada en la web:** 28/11/2026 · **Fuente:** Consejo Profesional CABA (02/11/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/0ad76ffc19e328803eb19421
 - **Generado por:** ABM Instagram Kit
@@ -189,7 +281,7 @@ Hola, gracias por tu mensaje. Contanos cuál es tu condición frente a ARCA y qu
 
 ---
 
-## 3. ARCA habilitó la Declaración Jurada Simplificada: paso a paso para el nuevo Formulario 2711
+## 4. ARCA habilitó la Declaración Jurada Simplificada: paso a paso para el nuevo Formulario 2711
 - **Categoría:** Impuestos · **Publicada en la web:** 20/11/2026 · **Fuente:** Blog del Contador (20/11/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/b92f22f393fee0b11048a1c4
 - **Generado por:** ABM Instagram Kit
@@ -281,7 +373,7 @@ Hola, gracias por tu mensaje. Contanos cuál es tu condición frente a ARCA y qu
 
 ---
 
-## 4. Casas particulares: ¿Cómo hago el recibo de sueldo?
+## 5. Casas particulares: ¿Cómo hago el recibo de sueldo?
 - **Categoría:** Sueldos · **Publicada en la web:** 18/11/2026 · **Fuente:** ARCA (17/11/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/ea09e9fd49858c8bac3eae92
 - **Generado por:** ABM Instagram Kit
@@ -373,7 +465,7 @@ Hola, gracias por escribir a ABM. Contanos cuántas personas tenés registradas 
 
 ---
 
-## 5. RIFL: reglamentan la reducción de contribuciones patronales para nuevas contrataciones hasta 2027
+## 6. RIFL: reglamentan la reducción de contribuciones patronales para nuevas contrataciones hasta 2027
 - **Categoría:** Actualidad · **Publicada en la web:** 17/11/2026 · **Fuente:** Blog del Contador (17/11/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/14fbefb30b55eb8545707ecd
 - **Generado por:** ABM Instagram Kit
@@ -461,98 +553,6 @@ ALT: Carrusel de 5 placas de ABM Estudio Contable sobre "RIFL: reglamentan la re
 
 Respuesta rápida DM/WhatsApp:
 Hola, gracias por tu consulta. Contanos el rubro de tu actividad o empresa y qué punto de la reglamentación necesitás revisar.
-```
-
----
-
-## 6. Nuevo recibo de sueldo: el dato obligatorio que quedó afuera y las dudas que deberá aclarar el Gobierno
-- **Categoría:** Sueldos · **Publicada en la web:** 17/11/2026 · **Fuente:** Blog del Contador (17/11/2026)
-- **Nota web:** https://estudiocontableabm.com.ar/novedades/be2689a43c511117e89a8d33
-- **Generado por:** ABM Instagram Kit
-
-### Carrusel de 5 placas (para Canva · 1080 × 1350)
-
-**Placa 1 — Novedad Sueldos**
-```text
-Nuevo recibo de sueldo
-
-El dato obligatorio que quedó afuera y las dudas que deberá aclarar el Gobierno
-
-Deslizá para ver qué revisar →
-```
-
-**Placa 2 — Alcance**
-```text
-¿A quiénes alcanza?
-
-Empleadores, pymes, comercios y responsables de liquidación de haberes.
-
-Área: Sueldos
-```
-
-**Placa 3 — Qué cambió**
-```text
-Puntos clave de la novedad
-
-El nuevo modelo de recibo de sueldo establecido por el Decreto 407/2026 continúa generando dudas operativas entre empleadores, estudios contables, liquidadores y áreas de recursos humanos.
-
-Referencia: Decreto 407/2026.
-```
-
-**Placa 4 — Qué revisar**
-```text
-3 pasos antes de consultar
-
-1. Verificá cómo impacta el cambio en los próximos recibos y liquidaciones de F.931.
-2. Confirmá las fechas de entrada en vigencia y la reglamentación aplicable.
-3. Revisá la nómina y la documentación laboral respaldatoria del período.
-
-No compartas clave fiscal por DM.
-```
-
-**Placa 5 — ABM Estudio Contable**
-```text
-¿Querés revisar tu caso?
-
-Atención directa con la Cra. Alejandra Mayta.
-Escribinos por DM o por WhatsApp al +54 11 6817 2147.
-
-Guardá este post · @abm.estudiocontable
-```
-
-### Epígrafe completo (listo para pegar en Instagram)
-```text
-Nuevo recibo de sueldo: el dato obligatorio que quedó afuera y las dudas que deberá aclarar el Gobierno
-
-El nuevo modelo de recibo de sueldo establecido por el Decreto 407/2026 continúa generando dudas operativas entre empleadores, estudios contables, liquidadores y áreas de recursos humanos.
-
-¿A quién le sirve? Empleadores, pymes, comercios y responsables de liquidación de haberes.
-
-Si querés revisar cómo se aplica a tu actividad, escribinos por DM o por WhatsApp al +54 11 6817 2147. Atención directa de la Cra. Alejandra Mayta en CABA.
-Podés leer la nota completa desde el enlace de nuestra biografía o pedirnos el link por mensaje.
-
-Fuente consultada: Blog del Contador (17/11/2026). Nota informativa general; cada situación se evalúa en consulta.
-
-#LiquidacionDeSueldos #Empleadores #PymesArgentina #ARCA #ABMEstudioContable #ParquePatricios
-```
-
-### Historia (Story) + Enlace con UTM
-```text
-📌 Nuevo recibo de sueldo
-El dato obligatorio que quedó afuera y las dudas que deberá aclarar el Gobierno
-
-Leé la nota completa en nuestra web 👇
-
-Sticker de enlace ("Leer nota en ABM"):
-https://estudiocontableabm.com.ar/novedades/be2689a43c511117e89a8d33?utm_source=instagram&utm_medium=story&utm_campaign=novedades_abm&utm_content=noticia_be2689a43c
-```
-
-### Texto alternativo (Accesibilidad) y Respuesta rápida DM
-```text
-ALT: Carrusel de 5 placas de ABM Estudio Contable sobre "Nuevo recibo de sueldo: el dato obligatorio que quedó afuera y las dudas que deberá aclarar el Gobierno": alcance para empleadores, pymes, comercios y responsables de liquidación de haberes, resumen de la novedad, checklist de revisión y contacto directo.
-
-Respuesta rápida DM/WhatsApp:
-Hola, gracias por escribir a ABM. Contanos cuántas personas tenés registradas o qué duda tenés sobre recibos y liquidaciones para orientarte.
 ```
 
 ---
