@@ -1,5 +1,37 @@
 [
   {
+    "id": "2cf411818b6e691ccdca84ad",
+    "slug": "2cf411818b6e691ccdca84ad",
+    "title": "Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales",
+    "summary": "Novedades en materia de sueldos: qué informó la fuente de referencia y qué aspectos revisar según tu actividad.",
+    "sections": [
+      {
+        "heading": "Qué se informó oficialmente",
+        "text": "De acuerdo con la publicación de referencia (Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales), se informaron novedades vinculadas con sueldos: La nueva funcionalidad permite a las trabajadoras del sector generar, descargar y validar un comprobante oficial con el detalle de sus ingresos registrados mediante código QR La Agencia de Recaudación y Control Aduanero (ARCA) puso a disposición el Certificado Digital de Ingresos Laborales destinado al personal comprendido en el Régimen Especial de Casas Particulares.La herramienta, disponible a través del servicio con Clave Fiscal “Personal de Casas Particulares”, permite obtener un documento electrónico…"
+      },
+      {
+        "heading": "A quiénes alcanza esta novedad",
+        "text": "Resulta aplicable a empleadores, pymes, comercios y responsables de liquidación de haberes que deban revisar recibos, cargas sociales o documentación laboral."
+      },
+      {
+        "heading": "Recomendaciones prácticas del estudio",
+        "text": "Conviene reunir la documentación del período, verificar el estado en las plataformas oficiales y consultar con el estudio antes del próximo vencimiento para evaluar cómo impacta en tu caso particular."
+      }
+    ],
+    "category": "Sueldos",
+    "service": "sueldos",
+    "publishedAt": "2026-12-16T05:07:42.992Z",
+    "reviewedAt": null,
+    "author": "ABM Estudio Contable",
+    "sources": [
+      {
+        "title": "Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales",
+        "url": "https://servicioscf.arca.gob.ar/publico/sitio/contenido/novedad/ver.aspx?id=6020",
+        "date": "2026-12-15"
+      }
+    ]
+  },
+  {
     "id": "f6af644e2ad9394ecec84cff",
     "slug": "f6af644e2ad9394ecec84cff",
     "title": "Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación",

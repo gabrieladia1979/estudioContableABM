@@ -1,11 +1,103 @@
 # 📸 Kits de Instagram listos para copiar · ABM Estudio Contable
 
-> **Última actualización automática:** 15/12/2026 (08:49 UTC)  
+> **Última actualización automática:** 16/12/2026 (05:07 UTC)  
 > **Cuenta:** @abm.estudiocontable · **WhatsApp:** +54 11 6817 2147 · **Web:** https://estudiocontableabm.com.ar  
 > **Cómo usar este archivo:** Abrilo desde GitHub (en PC o celular) y tocá el ícono **Copiar** arriba a la derecha de cada bloque para pasarlo directo a Canva o Instagram.
 
 ---
-## 1. Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación
+## 1. Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales
+- **Categoría:** Sueldos · **Publicada en la web:** 16/12/2026 · **Fuente:** ARCA (15/12/2026)
+- **Nota web:** https://estudiocontableabm.com.ar/novedades/2cf411818b6e691ccdca84ad
+- **Generado por:** ABM Instagram Kit
+
+### Carrusel de 5 placas (para Canva · 1080 × 1350)
+
+**Placa 1 — Novedad Sueldos**
+```text
+Casas Particulares
+
+ARCA incorpora el Certificado Digital de Ingresos Laborales
+
+Deslizá para ver qué revisar →
+```
+
+**Placa 2 — Alcance**
+```text
+¿A quiénes alcanza?
+
+Resulta aplicable a empleadores, pymes, comercios y responsables de liquidación de haberes que deban revisar recibos, cargas sociales o documentación laboral.
+
+Área: Sueldos
+```
+
+**Placa 3 — Qué cambió**
+```text
+Puntos clave de la novedad
+
+De acuerdo con la publicación de referencia (Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales), se informaron novedades vinculadas con sueldos: La nueva funcionalidad permite a las trabajadoras del sector generar, descargar y validar un comprobante oficial con el…
+
+Fuente: ARCA (15/12/2026).
+```
+
+**Placa 4 — Qué revisar**
+```text
+3 pasos antes de consultar
+
+1. Verificá cómo impacta el cambio en los próximos recibos y liquidaciones de F.931.
+2. Confirmá las fechas de entrada en vigencia y la reglamentación aplicable.
+3. Revisá la nómina y la documentación laboral respaldatoria del período.
+
+No compartas clave fiscal por DM.
+```
+
+**Placa 5 — ABM Estudio Contable**
+```text
+¿Querés revisar tu caso?
+
+Atención directa con la Cra. Alejandra Mayta.
+Escribinos por DM o por WhatsApp al +54 11 6817 2147.
+
+Guardá este post · @abm.estudiocontable
+```
+
+### Epígrafe completo (listo para pegar en Instagram)
+```text
+Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales
+
+De acuerdo con la publicación de referencia (Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales), se informaron novedades vinculadas con sueldos: La nueva funcionalidad permite a las trabajadoras del sector generar, descargar y validar un comprobante oficial con el…
+
+¿A quién le sirve? Resulta aplicable a empleadores, pymes, comercios y responsables de liquidación de haberes que deban revisar recibos, cargas sociales o documentación laboral.
+
+Si querés revisar cómo se aplica a tu actividad, escribinos por DM o por WhatsApp al +54 11 6817 2147. Atención directa de la Cra. Alejandra Mayta en CABA.
+Podés leer la nota completa desde el enlace de nuestra biografía o pedirnos el link por mensaje.
+
+Fuente consultada: ARCA (15/12/2026). Nota informativa general; cada situación se evalúa en consulta.
+
+#LiquidacionDeSueldos #Empleadores #PymesArgentina #ARCA #ABMEstudioContable #ParquePatricios
+```
+
+### Historia (Story) + Enlace con UTM
+```text
+📌 Casas Particulares
+ARCA incorpora el Certificado Digital de Ingresos Laborales
+
+Leé la nota completa en nuestra web 👇
+
+Sticker de enlace ("Leer nota en ABM"):
+https://estudiocontableabm.com.ar/novedades/2cf411818b6e691ccdca84ad?utm_source=instagram&utm_medium=story&utm_campaign=novedades_abm&utm_content=noticia_2cf411818b
+```
+
+### Texto alternativo (Accesibilidad) y Respuesta rápida DM
+```text
+ALT: Carrusel de 5 placas de ABM Estudio Contable sobre "Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales": alcance para resulta aplicable a empleadores, pymes, comercios y responsables de liquidación de haberes que deban revisar recibos, cargas sociales o documentación laboral, resumen de la novedad, checklist de revisión y contacto directo.
+
+Respuesta rápida DM/WhatsApp:
+Hola, gracias por escribir a ABM. Contanos cuántas personas tenés registradas o qué duda tenés sobre recibos y liquidaciones para orientarte.
+```
+
+---
+
+## 2. Más herramientas para que los exportadores utilicen reintegros aduaneros y recupero de IVA por exportación
 - **Categoría:** Impuestos · **Publicada en la web:** 09/12/2026 · **Fuente:** ARCA (09/12/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/f6af644e2ad9394ecec84cff
 - **Generado por:** ABM Instagram Kit
@@ -97,7 +189,7 @@ Hola, gracias por tu mensaje. Contanos cuál es tu condición frente a ARCA y qu
 
 ---
 
-## 2. Fondo de Asistencia Laboral: Cómo deberán declarar los empleadores desde el período diciembre de 2026
+## 3. Fondo de Asistencia Laboral: Cómo deberán declarar los empleadores desde el período diciembre de 2026
 - **Categoría:** Sueldos · **Publicada en la web:** 02/12/2026 · **Fuente:** ARCA (01/12/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/1b6874c62488ac56f8788d62
 - **Generado por:** ABM Instagram Kit
@@ -189,7 +281,7 @@ Hola, gracias por escribir a ABM. Contanos cuántas personas tenés registradas 
 
 ---
 
-## 3. La UIF reglamentó el nuevo régimen de Inocencia Fiscal
+## 4. La UIF reglamentó el nuevo régimen de Inocencia Fiscal
 - **Categoría:** Impuestos · **Publicada en la web:** 28/11/2026 · **Fuente:** Consejo Profesional CABA (02/11/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/0ad76ffc19e328803eb19421
 - **Generado por:** ABM Instagram Kit
@@ -281,7 +373,7 @@ Hola, gracias por tu mensaje. Contanos cuál es tu condición frente a ARCA y qu
 
 ---
 
-## 4. ARCA habilitó la Declaración Jurada Simplificada: paso a paso para el nuevo Formulario 2711
+## 5. ARCA habilitó la Declaración Jurada Simplificada: paso a paso para el nuevo Formulario 2711
 - **Categoría:** Impuestos · **Publicada en la web:** 20/11/2026 · **Fuente:** Blog del Contador (20/11/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/b92f22f393fee0b11048a1c4
 - **Generado por:** ABM Instagram Kit
@@ -373,7 +465,7 @@ Hola, gracias por tu mensaje. Contanos cuál es tu condición frente a ARCA y qu
 
 ---
 
-## 5. Casas particulares: ¿Cómo hago el recibo de sueldo?
+## 6. Casas particulares: ¿Cómo hago el recibo de sueldo?
 - **Categoría:** Sueldos · **Publicada en la web:** 18/11/2026 · **Fuente:** ARCA (17/11/2026)
 - **Nota web:** https://estudiocontableabm.com.ar/novedades/ea09e9fd49858c8bac3eae92
 - **Generado por:** ABM Instagram Kit
@@ -461,98 +553,6 @@ ALT: Carrusel de 5 placas de ABM Estudio Contable sobre "Casas particulares: ¿C
 
 Respuesta rápida DM/WhatsApp:
 Hola, gracias por escribir a ABM. Contanos cuántas personas tenés registradas o qué duda tenés sobre recibos y liquidaciones para orientarte.
-```
-
----
-
-## 6. RIFL: reglamentan la reducción de contribuciones patronales para nuevas contrataciones hasta 2027
-- **Categoría:** Actualidad · **Publicada en la web:** 17/11/2026 · **Fuente:** Blog del Contador (17/11/2026)
-- **Nota web:** https://estudiocontableabm.com.ar/novedades/14fbefb30b55eb8545707ecd
-- **Generado por:** ABM Instagram Kit
-
-### Carrusel de 5 placas (para Canva · 1080 × 1350)
-
-**Placa 1 — Actualidad Legal**
-```text
-RIFL
-
-Reglamentan la reducción de contribuciones patronales para nuevas contrataciones hasta 2027
-
-Deslizá para ver qué revisar →
-```
-
-**Placa 2 — Alcance**
-```text
-¿A quiénes alcanza?
-
-Empleadores, pymes y contribuyentes alcanzados por reformas y reglamentaciones.
-
-Área: Actualidad
-```
-
-**Placa 3 — Qué cambió**
-```text
-Puntos clave de la novedad
-
-El Poder Ejecutivo reglamentó el Régimen de Incentivo a la Formalización Laboral (RIFL), estableciendo un esquema de reducción de contribuciones patronales para fomentar la registración de trabajadores en el sector privado, en el marco de la reforma introducida por la Ley 27.802.
-
-Referencia: Ley 27.802.
-```
-
-**Placa 4 — Qué revisar**
-```text
-3 pasos antes de consultar
-
-1. Confirmá la fecha de entrada en vigencia y la reglamentación aplicable a tu rubro.
-2. Diferenciá qué normas ya rigen hoy y cuáles requieren instrumentación posterior.
-3. Revisá contratos, nómina o presentaciones vigentes antes de tomar decisiones.
-
-No compartas clave fiscal por DM.
-```
-
-**Placa 5 — ABM Estudio Contable**
-```text
-¿Querés revisar tu caso?
-
-Atención directa con la Cra. Alejandra Mayta.
-Escribinos por DM o por WhatsApp al +54 11 6817 2147.
-
-Guardá este post · @abm.estudiocontable
-```
-
-### Epígrafe completo (listo para pegar en Instagram)
-```text
-RIFL: reglamentan la reducción de contribuciones patronales para nuevas contrataciones hasta 2027
-
-El Poder Ejecutivo reglamentó el Régimen de Incentivo a la Formalización Laboral (RIFL), estableciendo un esquema de reducción de contribuciones patronales para fomentar la registración de trabajadores en el sector privado, en el marco de la reforma introducida por la Ley 27.802.
-
-¿A quién le sirve? Empleadores, pymes y contribuyentes alcanzados por reformas y reglamentaciones.
-
-Si querés revisar cómo se aplica a tu actividad, escribinos por DM o por WhatsApp al +54 11 6817 2147. Atención directa de la Cra. Alejandra Mayta en CABA.
-Podés leer la nota completa desde el enlace de nuestra biografía o pedirnos el link por mensaje.
-
-Fuente consultada: Blog del Contador (17/11/2026). Nota informativa general; cada situación se evalúa en consulta.
-
-#ActualidadFiscal #ReformaLaboral #PymesArgentina #EstudioContable #ABMEstudioContable #ParquePatricios
-```
-
-### Historia (Story) + Enlace con UTM
-```text
-📌 RIFL
-Reglamentan la reducción de contribuciones patronales para nuevas contrataciones hasta 2027
-
-Leé la nota completa en nuestra web 👇
-
-Sticker de enlace ("Leer nota en ABM"):
-https://estudiocontableabm.com.ar/novedades/14fbefb30b55eb8545707ecd?utm_source=instagram&utm_medium=story&utm_campaign=novedades_abm&utm_content=noticia_14fbefb30b
-```
-
-### Texto alternativo (Accesibilidad) y Respuesta rápida DM
-```text
-ALT: Carrusel de 5 placas de ABM Estudio Contable sobre "RIFL: reglamentan la reducción de contribuciones patronales para nuevas contrataciones hasta 2027": alcance para empleadores, pymes y contribuyentes alcanzados por reformas y reglamentaciones, resumen de la novedad, checklist de revisión y contacto directo.
-
-Respuesta rápida DM/WhatsApp:
-Hola, gracias por tu consulta. Contanos el rubro de tu actividad o empresa y qué punto de la reglamentación necesitás revisar.
 ```
 
 ---
