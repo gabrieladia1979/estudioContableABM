@@ -1,5 +1,6 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
+import { fetchWithRetry } from './resilience.mjs';
 import {
   ABM_INSTAGRAM_HANDLE,
   ABM_SITE_ORIGIN,
@@ -71,7 +72,7 @@ function validateAiInstagramPayload(payload) {
   return true;
 }
 
-export async function generateInstagramKitWithAI(article, { fetcher = fetch } = {}) {
+export async function generateInstagramKitWithAI(article, { fetcher = fetch, retryOptions = { maxAttempts: 2, baseDelayMs: 250 } } = {}) {
   const baseKit = buildDeterministicInstagramKit(article);
   const openaiKey = process.env.OPENAI_API_KEY;
   const geminiKey = process.env.GEMINI_API_KEY;
@@ -105,9 +106,8 @@ export async function generateInstagramKitWithAI(article, { fetcher = fetch } = 
   if (openaiKey) {
     try {
       const model = process.env.NEWS_AI_MODEL || 'gpt-4o-mini';
-      const response = await fetcher('https://api.openai.com/v1/responses', {
+      const response = await fetchWithRetry('https://api.openai.com/v1/responses', {
         method: 'POST',
-        signal: AbortSignal.timeout(40000),
         headers: {
           Authorization: `Bearer ${openaiKey}`,
           'Content-Type': 'application/json',
@@ -127,7 +127,7 @@ export async function generateInstagramKitWithAI(article, { fetcher = fetch } = 
             },
           },
         }),
-      });
+      }, { fetcher, retryOptions, timeoutMs: 40_000 });
       if (response.ok) {
         const data = await response.json();
         const text = data.output?.flatMap(item => item.content || []).filter(item => item.type === 'output_text').map(item => item.text).join('');
@@ -142,9 +142,8 @@ export async function generateInstagramKitWithAI(article, { fetcher = fetch } = 
   if (!parsed && geminiKey) {
     try {
       const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${geminiKey}`;
-      const response = await fetcher(geminiUrl, {
+      const response = await fetchWithRetry(geminiUrl, {
         method: 'POST',
-        signal: AbortSignal.timeout(40000),
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           contents: [
@@ -162,7 +161,7 @@ export async function generateInstagramKitWithAI(article, { fetcher = fetch } = 
             maxOutputTokens: 1800,
           },
         }),
-      });
+      }, { fetcher, retryOptions, timeoutMs: 40_000 });
       if (response.ok) {
         const data = await response.json();
         const text = data.candidates?.[0]?.content?.parts?.[0]?.text;

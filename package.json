@@ -17,8 +17,11 @@
     "outreach:search": "node scripts/outreach-search.mjs",
     "outreach:preview": "node scripts/outreach-send.mjs --preview",
     "outreach:send": "node scripts/outreach-send.mjs --send",
+    "outreach:recovered": "python scripts/reenviar-recuperados-tanda.py",
     "marketing:auto": "node scripts/marketing-auto.mjs",
-    "instagram:auto": "node scripts/instagram-auto.mjs"
+    "instagram:auto": "node scripts/instagram-auto.mjs",
+    "bi:sync": "node scripts/bi-sync.mjs",
+    "bi:sync:py": "python scripts/bi_etl_pipeline.py"
   },
   "dependencies": {
     "@netlify/blobs": "^11.1.6",

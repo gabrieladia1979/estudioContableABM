@@ -44,20 +44,23 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: npm run instagram:auto
 
-      - name: Verificar si hay noticias o kits de Instagram nuevos
+      - name: Actualizar snapshot BI y Fuente Única de Verdad (SSOT)
+        run: npm run bi:sync
+
+      - name: Verificar si hay noticias, kits de Instagram o métricas BI nuevas
         id: git-check
         run: |
-          if [ -n "$(git status --porcelain -- src/data/publishedNews.json src/data/instagramKits.json marketing/instagram/PARA_COPIAR.md)" ]; then
+          if [ -n "$(git status --porcelain -- src/data/publishedNews.json src/data/instagramKits.json src/data/biSnapshot.json marketing/instagram/PARA_COPIAR.md)" ]; then
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
           else
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Commitear y pushear noticias y kits de Instagram
+      - name: Commitear y pushear noticias, kits e indicadores BI
         if: steps.git-check.outputs.has_changes == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- src/data/publishedNews.json src/data/instagramKits.json marketing/instagram/PARA_COPIAR.md
-          git commit -m "chore(news): sincronización automática de noticias y kits de Instagram"
+          git add -- src/data/publishedNews.json src/data/instagramKits.json src/data/biSnapshot.json marketing/instagram/PARA_COPIAR.md
+          git commit -m "chore(bi+news): sincronización automática de noticias, kits y snapshot SSOT"
           git push

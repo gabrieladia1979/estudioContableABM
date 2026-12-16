@@ -31,3 +31,5 @@ dist-ssr
 
 outreach/previews/
 outreach/campaign-log.json
+__pycache__/
+*.pyc

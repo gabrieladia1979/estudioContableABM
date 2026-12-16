@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'react';
-import { ArrowUpRight, Check, Clock3, Copy, Instagram, Mail, MapPin, Phone } from 'lucide-react';
-import { useLocation } from 'react-router-dom';
+import { useEffect, useMemo, useState } from 'react';
+import { ArrowUpRight, BookOpen, Check, Clock3, Copy, Instagram, Mail, MapPin, Phone } from 'lucide-react';
+import { Link, useLocation } from 'react-router-dom';
 import WhatsAppIcon from '../WhatsAppIcon';
 import { email, phoneDisplay, phoneHref, whatsappLink } from '../../data/contact';
 import { trackEvent } from '../../data/analytics';
+import { buildQualifiedMessage, getGroundedConsultationContext } from '../../utils/consultationGrounding';
 
 const CONSULTATION_TOPICS = [
   {
@@ -58,20 +59,31 @@ export default function ContactForm() {
   const { search } = useLocation();
   const [selectedId, setSelectedId] = useState('general');
   const [copied, setCopied] = useState(false);
+  const [triageAnswers, setTriageAnswers] = useState({});
+  const [utmSource, setUtmSource] = useState('');
 
   useEffect(() => {
-    const requestedTopic = new URLSearchParams(search).get('tema');
+    const params = new URLSearchParams(search);
+    const requestedTopic = params.get('tema');
     if (requestedTopic === 'monotributo') setSelectedId('monotributo');
     if (requestedTopic === 'arca') setSelectedId('arca');
     if (requestedTopic === 'sociedad') setSelectedId('sociedad');
+    if (requestedTopic === 'pymes') setSelectedId('pymes');
+    const storedUtm = params.get('utm_source') || (typeof window !== 'undefined' ? window.sessionStorage.getItem('abm_utm_source') : '') || '';
+    setUtmSource(storedUtm);
   }, [search]);
 
   const activeTopic = CONSULTATION_TOPICS.find(item => item.id === selectedId) || CONSULTATION_TOPICS[0];
-  const mailHref = `mailto:${email}?subject=${encodeURIComponent(`Consulta ABM · ${activeTopic.label}`)}&body=${encodeURIComponent(activeTopic.message)}`;
+  const groundedContext = useMemo(() => getGroundedConsultationContext(activeTopic.id), [activeTopic.id]);
+  const preparedMessage = useMemo(
+    () => buildQualifiedMessage(activeTopic, triageAnswers, utmSource),
+    [activeTopic, triageAnswers, utmSource],
+  );
+  const mailHref = `mailto:${email}?subject=${encodeURIComponent(`Consulta ABM · ${activeTopic.label}`)}&body=${encodeURIComponent(preparedMessage)}`;
 
   const handleCopy = async () => {
     try {
-      await copyText(activeTopic.message);
+      await copyText(preparedMessage);
       setCopied(true);
       window.setTimeout(() => setCopied(false), 2000);
     } catch {
@@ -107,6 +119,7 @@ export default function ContactForm() {
                     className={`contact-topic-button ${active ? 'is-selected' : ''}`}
                     onClick={() => {
                       setSelectedId(item.id);
+                      setTriageAnswers({});
                       setCopied(false);
                     }}
                   >
@@ -117,6 +130,42 @@ export default function ContactForm() {
               })}
             </div>
 
+            <div className="contact-triage-box" aria-label="Completar contexto opcional para agilizar la consulta">
+              <div className="contact-triage-head">
+                <strong>Opcional · Completá 2 datos para llegar con el diagnóstico listo</strong>
+                <span>Servicio vinculado: {groundedContext.serviceTitle}</span>
+              </div>
+              <div className="contact-triage-fields">
+                {groundedContext.triageFields.map(field => (
+                  <label key={field.key}>
+                    <span>{field.label}</span>
+                    <input
+                      type="text"
+                      maxLength={140}
+                      placeholder={field.placeholder}
+                      value={triageAnswers[field.key] || ''}
+                      onChange={event => {
+                        setTriageAnswers(prev => ({ ...prev, [field.key]: event.target.value }));
+                        setCopied(false);
+                      }}
+                    />
+                  </label>
+                ))}
+              </div>
+              {groundedContext.relatedNews.length > 0 && (
+                <div className="contact-grounding-links">
+                  <small><BookOpen size={13} className="inline mr-1" />Novedades verificadas del estudio sobre este tema:</small>
+                  <div className="contact-grounding-pills">
+                    {groundedContext.relatedNews.map(news => (
+                      <Link key={news.id} to={`/novedades/${news.slug}`}>
+                        {news.title}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+
             <div className="contact-preview-box">
               <div className="contact-preview-head">
                 <span>Mensaje sugerido para enviar</span>
@@ -125,12 +174,12 @@ export default function ContactForm() {
                   <span role="status">{copied ? 'Copiado' : 'Copiar texto'}</span>
                 </button>
               </div>
-              <p className="contact-preview-text">{activeTopic.message}</p>
+              <p className="contact-preview-text">{preparedMessage}</p>
             </div>
 
             <div className="contact-primary-actions">
               <a
-                href={whatsappLink(activeTopic.message)}
+                href={whatsappLink(preparedMessage)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="contact-action-whatsapp"

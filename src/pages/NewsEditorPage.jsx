@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import InstagramCopyTab from '../components/InstagramCopyTab';
+import BiOperationsTab from '../components/BiOperationsTab';
 
 const states = { candidate: 'Tema detectado', draft: 'Borrador', generating: 'Generando', published: 'Publicado', archived: 'Archivado' };
 const date = value => !value ? 'Fecha por verificar' : /^\d{4}-\d{2}-\d{2}$/.test(value) ? value.split('-').reverse().join('/') : new Date(value).toLocaleDateString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires' });
@@ -151,10 +152,21 @@ export default function NewsEditorPage() {
         >
           📸 Instagram · Para copiar
         </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'bi'}
+          className={activeTab === 'bi' ? 'is-primary' : ''}
+          onClick={() => setActiveTab('bi')}
+        >
+          📊 BI & Backoffice (SSOT)
+        </button>
       </div>
       <div className="news-editor-status">{data.local && <strong>Vista local · las publicaciones se guardan solo en esta PC.</strong>}<span>Última búsqueda: {data.scan ? date(data.scan.checkedAt) : 'Todavía no se realizó'}</span><span>{data.aiReady ? 'IA lista para redacción' : 'Redacción asistida / manual'}</span></div>
       {activeTab === 'instagram' ? (
         <InstagramCopyTab liveArticles={data.articles} />
+      ) : activeTab === 'bi' ? (
+        <BiOperationsTab liveArticles={data.articles} scanInfo={data.scan} aiReady={data.aiReady} />
       ) : (
         <>
           {data.scan && <details className="mb-5 rounded-xl border border-primary-100 bg-white p-4"><summary className="cursor-pointer">Estado de las fuentes consultadas</summary><ul className="mt-3 grid gap-2 text-sm">{data.scan.sources.map(source => <li key={source.name}>{source.name}: {source.ok ? source.count + ' publicaciones detectadas' : source.error}</li>)}</ul></details>}

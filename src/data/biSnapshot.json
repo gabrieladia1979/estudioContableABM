@@ -1,0 +1,252 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-16T16:01:30.658458Z",
+  "ssotSummary": {
+    "totalUniqueAccounts": 7139,
+    "verifiedLocalAccounts": 56,
+    "recoveredBounceAccounts": 109,
+    "cleanHistoricalBacklog": 6974,
+    "dlqPendingCount": 0,
+    "crmTrackedOpportunities": 0
+  },
+  "funnel": [
+    {
+      "step": "1. Universo SSOT Depurado",
+      "count": 7139,
+      "note": "Cuentas B2B únicas deduplicadas y filtradas por calidad/dominio"
+    },
+    {
+      "step": "2. Prospectos Locales + Recuperados Activos",
+      "count": 165,
+      "note": "Comuna 4/5 + rebotes corregidos con fuente web verificada"
+    },
+    {
+      "step": "3. Borradores Personalizados Listos",
+      "count": 50,
+      "note": "Pre-aprobados con ángulo contable por rubro"
+    },
+    {
+      "step": "4. Contactados Efectivos (Email B2B)",
+      "count": 109,
+      "note": "Envíos confirmados con trazabilidad e idempotencia"
+    },
+    {
+      "step": "5. Consultas / Conversaciones CRM",
+      "count": 0,
+      "note": "Registradas en marketing/seguimiento.csv"
+    },
+    {
+      "step": "6. Propuestas & Clientes Confirmados",
+      "count": 0,
+      "note": "0 propuestas · 0 clientes cerrados"
+    }
+  ],
+  "dimensions": {
+    "localByBarrio": [
+      {
+        "label": "Parque Patricios",
+        "count": 19
+      },
+      {
+        "label": "Barracas",
+        "count": 12
+      },
+      {
+        "label": "Boedo",
+        "count": 12
+      },
+      {
+        "label": "Nueva Pompeya",
+        "count": 9
+      },
+      {
+        "label": "Constitucion",
+        "count": 2
+      },
+      {
+        "label": "San Cristobal",
+        "count": 1
+      },
+      {
+        "label": "Almagro",
+        "count": 1
+      }
+    ],
+    "localByAngle": [
+      {
+        "label": "asesoramiento_general",
+        "count": 30
+      },
+      {
+        "label": "ingresos_brutos_iva",
+        "count": 11
+      },
+      {
+        "label": "sueldos_laboral",
+        "count": 11
+      },
+      {
+        "label": "distrito_tech",
+        "count": 4
+      }
+    ],
+    "universeBySegment": [
+      {
+        "label": "PyMEs, Comercios e Industrias",
+        "count": 3582
+      },
+      {
+        "label": "Sociedades y Cooperativas",
+        "count": 3548
+      },
+      {
+        "label": "Monotributo y Profesionales",
+        "count": 9
+      }
+    ],
+    "universeByStage": [
+      {
+        "label": "backlog_historico",
+        "count": 6974
+      },
+      {
+        "label": "contactado",
+        "count": 109
+      },
+      {
+        "label": "borrador_listo",
+        "count": 50
+      },
+      {
+        "label": "prospecto_verificado",
+        "count": 6
+      }
+    ]
+  },
+  "contentAndAiReadiness": {
+    "publishedArticlesCount": 27,
+    "instagramKitsCount": 12,
+    "articlesByCategory": {
+      "Sueldos": 8,
+      "Impuestos": 9,
+      "Actualidad": 5,
+      "Pymes": 1,
+      "Monotributo": 3,
+      "Finanzas": 1
+    },
+    "ragGroundingReady": true
+  },
+  "dataQuality": {
+    "totalInspected": 7410,
+    "qualityScore": 97.76,
+    "passedHardAssertions": true,
+    "counters": {
+      "invalidEmails": 57,
+      "duplicateEmails": 0,
+      "publicSectorRestricted": 187,
+      "missingCompanyNames": 109,
+      "newsMissingSource": 0
+    },
+    "sampleIssues": [
+      {
+        "severity": "high",
+        "source": "base_pendiente_csv",
+        "rule": "VALID_EMAIL_FORMAT",
+        "detail": "Email inválido detectado: \"-@gmail.com\" (AGENCIA DE ACCESO A LA INFORMACION PUBLICA)"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: mlmaccari@bienesdelestado.gob.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: oviedo.ramiro@inta.gob.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: atirachini@andis.gob.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: compras@anmac.gob.ar"
+      },
+      {
+        "severity": "high",
+        "source": "base_pendiente_csv",
+        "rule": "VALID_EMAIL_FORMAT",
+        "detail": "Email inválido detectado: \"-contacto@estudiocores.com\" (ARQ. CA S.A.)"
+      },
+      {
+        "severity": "high",
+        "source": "base_pendiente_csv",
+        "rule": "VALID_EMAIL_FORMAT",
+        "detail": "Email inválido detectado: \"---r.contreras92@yahoo.com.ar\" (ARQ. MARIO ROBERTO ALVAREZ Y A)"
+      },
+      {
+        "severity": "high",
+        "source": "base_pendiente_csv",
+        "rule": "VALID_EMAIL_FORMAT",
+        "detail": "Email inválido detectado: \"--francotbe@gmail.com\" (ART MUTUAL RURAL DE SEGUROS DE RIESGOS DEL TRABAJO)"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: orosato@inti.gob.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: sabdiaz3@abc.gob.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: ciie004@abc.gob.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: iie004@abc.gob.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: pcarrasc@tandar.cnea.gov.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: direccion-pteperon@ms.gba.gov.ar"
+      },
+      {
+        "severity": "medium",
+        "source": "base_pendiente_csv",
+        "rule": "B2B_DOMAIN_POLICY",
+        "detail": "Dominio estatal excluido de prospección comercial B2B: czanzottera@mincyt.gob.ar"
+      }
+    ]
+  },
+  "governance": {
+    "lawCompliance": "Ley 25.326 (Protección de Datos Personales Argentina) · Art. 27 & Decreto 1558/2001",
+    "securityControls": [
+      "Deduplicación determinística por clave canónica de email",
+      "Exclusión automática de emails malformados y dominios gubernamentales (.gob.ar) del backlog B2B",
+      "Separación estricta entre contactos verificados públicamente y base histórica sin constancia individual",
+      "Sin almacenamiento de claves fiscales ni PII sensible en frontend"
+    ]
+  }
+}
