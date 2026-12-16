@@ -47,7 +47,13 @@ export async function withExponentialBackoff(
         if (error && typeof error === 'object') error.attempts = attempt;
         throw error;
       }
-      const delayMs = computeBackoffMs(attempt, { baseDelayMs, maxDelayMs, jitterRatio, random });
+      const computedDelayMs = computeBackoffMs(attempt, { baseDelayMs, maxDelayMs, jitterRatio, random });
+      const retryAfterMs = Number.isFinite(error?.retryAfterSeconds) && error.retryAfterSeconds > 0
+        ? Math.round(error.retryAfterSeconds * 1000)
+        : 0;
+      const delayMs = retryAfterMs > 0
+        ? Math.min(maxDelayMs, Math.max(computedDelayMs, retryAfterMs))
+        : computedDelayMs;
       if (typeof onRetry === 'function') {
         onRetry({ attempt, nextAttempt: attempt + 1, delayMs, error });
       }
@@ -69,6 +75,7 @@ export async function fetchWithRetry(
     const response = await fetcher(url, attemptInit);
     if (TRANSIENT_STATUS_CODES.has(response.status)) {
       const retryAfterHeader = Number(response.headers?.get?.('retry-after'));
+      await response.body?.cancel?.().catch(() => {});
       const err = new Error(`HTTP ${response.status} desde servicio externo`);
       err.status = response.status;
       err.transient = true;

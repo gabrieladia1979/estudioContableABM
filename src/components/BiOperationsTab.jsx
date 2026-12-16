@@ -227,6 +227,9 @@ export default function BiOperationsTab({ liveArticles = [], scanInfo = null, ai
                   <strong>[{issue.rule}]</strong> {issue.detail}
                 </li>
               ))}
+              {!(dq.sampleIssues || []).length && (
+                <li>✅ Sin anomalías de calidad detectadas en el último ETL.</li>
+              )}
             </ul>
           </div>
         </div>

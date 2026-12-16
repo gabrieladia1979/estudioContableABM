@@ -26,7 +26,7 @@ function parseArgentineAmount(raw) {
 }
 
 function parseSimpleCsv(csvText) {
-  const text = String(csvText || '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+  const text = String(csvText || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
   if (!text.trim()) return [];
   const firstLine = text.split('\n', 1)[0] || '';
   const delimiter = firstLine.includes(';') && !firstLine.includes(',') ? ';' : ',';

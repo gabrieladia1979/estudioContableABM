@@ -2,7 +2,7 @@ const EMAIL_REGEX = /^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i;
 const PUBLIC_SECTOR_DOMAIN_REGEX = /\.(gob|gov|mil)(\.[a-z]{2})?$/i;
 
 export function parseCsvRecords(csvText) {
-  const text = String(csvText || '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
+  const text = String(csvText || '').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n').replace(/\r/g, '\n');
   if (!text.trim()) return [];
 
   const rows = [];

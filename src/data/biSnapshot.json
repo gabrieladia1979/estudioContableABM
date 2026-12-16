@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T16:01:30.658458Z",
+  "generatedAt": "2026-12-16T16:05:29.407339Z",
   "ssotSummary": {
     "totalUniqueAccounts": 7139,
     "verifiedLocalAccounts": 56,
@@ -92,12 +92,12 @@
     ],
     "universeBySegment": [
       {
-        "label": "PyMEs, Comercios e Industrias",
-        "count": 3582
+        "label": "Sociedades y Cooperativas",
+        "count": 3621
       },
       {
-        "label": "Sociedades y Cooperativas",
-        "count": 3548
+        "label": "PyMEs, Comercios e Industrias",
+        "count": 3509
       },
       {
         "label": "Monotributo y Profesionales",
@@ -138,13 +138,13 @@
   },
   "dataQuality": {
     "totalInspected": 7410,
-    "qualityScore": 97.76,
+    "qualityScore": 99.23,
     "passedHardAssertions": true,
     "counters": {
       "invalidEmails": 57,
       "duplicateEmails": 0,
       "publicSectorRestricted": 187,
-      "missingCompanyNames": 109,
+      "missingCompanyNames": 0,
       "newsMissingSource": 0
     },
     "sampleIssues": [

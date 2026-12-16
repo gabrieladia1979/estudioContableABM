@@ -59,7 +59,7 @@ def read_csv_safe(rel_path: str) -> list[dict[str, str]]:
     target = ROOT / rel_path
     if not target.exists():
         return []
-    with target.open("r", encoding="utf-8", newline="") as handle:
+    with target.open("r", encoding="utf-8-sig", newline="") as handle:
         reader = csv.DictReader(handle)
         return [{(k or "").strip(): (v or "").strip() for k, v in row.items()} for row in reader]
 
@@ -375,6 +375,14 @@ def main() -> None:
     snapshot = build_bi_snapshot()
     out_path = ROOT / "src" / "data" / "biSnapshot.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    if out_path.exists():
+        try:
+            existing = json.loads(out_path.read_text(encoding="utf-8"))
+            if {**existing, "generatedAt": None} == {**snapshot, "generatedAt": None}:
+                print(f"INFO Snapshot SSOT sin cambios en {out_path} (se conserva generatedAt={existing.get('generatedAt')})")
+                return
+        except Exception:
+            pass
     out_path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     summary = snapshot["ssotSummary"]
     dq = snapshot["dataQuality"]

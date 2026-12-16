@@ -58,8 +58,15 @@ async function main() {
   });
 
   const outJsonPath = resolve('src/data/biSnapshot.json');
+  const existing = await readJsonSafe(outJsonPath, null);
+  const stripTs = data => (data && typeof data === 'object' ? { ...data, generatedAt: null } : null);
+  if (existing && JSON.stringify(stripTs(existing)) === JSON.stringify(stripTs(snapshot))) {
+    console.log(`ℹ️ Snapshot SSOT sin cambios en ${outJsonPath} (se conserva generatedAt=${existing.generatedAt})`);
+    return;
+  }
+
   await mkdir(resolve('src/data'), { recursive: true });
-  await writeFile(outJsonPath, JSON.stringify(snapshot, null, 2), 'utf8');
+  await writeFile(outJsonPath, JSON.stringify(snapshot, null, 2) + '\n', 'utf8');
 
   console.log(`✅ Snapshot SSOT generado en ${outJsonPath}`);
   console.log(`   • Cuentas B2B únicas (SSOT): ${snapshot.ssotSummary.totalUniqueAccounts}`);

@@ -58,9 +58,10 @@ test('withExponentialBackoff reintenta fallos transitorios (429/503) y corta inm
   assert.equal(isTransientError({ status: 401 }), false);
 });
 
-test('fetchWithRetry crea un AbortSignal nuevo por intento cuando usa timeoutMs y CircuitBreaker abre al superar umbral', async () => {
+test('fetchWithRetry crea un AbortSignal nuevo por intento cuando usa timeoutMs, respeta Retry-After y CircuitBreaker abre al superar umbral', async () => {
   let step = 0;
   const seenSignals = [];
+  const recordedDelays = [];
   const response = await fetchWithRetry(
     'https://api.ejemplo.test/v1',
     {},
@@ -69,15 +70,21 @@ test('fetchWithRetry crea un AbortSignal nuevo por intento cuando usa timeoutMs 
       fetcher: async (_url, options) => {
         step += 1;
         seenSignals.push(options.signal);
-        if (step === 1) return new Response('Unavailable', { status: 503 });
+        if (step === 1) return new Response('Rate limited', { status: 429, headers: { 'retry-after': '2' } });
         return Response.json({ ok: true });
       },
-      retryOptions: { maxAttempts: 3, baseDelayMs: 1, sleepImpl: async () => {} },
+      retryOptions: {
+        maxAttempts: 3,
+        baseDelayMs: 50,
+        maxDelayMs: 3000,
+        sleepImpl: async ms => { recordedDelays.push(ms); },
+      },
     },
   );
   assert.equal(response.status, 200);
   assert.equal(seenSignals.length, 2);
   assert.notEqual(seenSignals[0], seenSignals[1]);
+  assert.equal(recordedDelays[0], 2000);
 
   let clock = 1000;
   const breaker = createCircuitBreaker({ failureThreshold: 2, cooldownMs: 5000, now: () => clock });
@@ -124,8 +131,9 @@ test('BI Warehouse SSOT deduplica cuentas, excluye emails corruptos y dominios e
   assert.equal(isValidEmailAddress('-@gmail.com'), false);
   assert.equal(isValidEmailAddress('info@empresa.com.ar'), true);
 
-  const csvRows = parseCsvRecords('id,empresa,email\n1,"Empresa, S.A.",info@empresa.com.ar\n2,Organismo,compras@anmac.gob.ar\n3,Invalido,-@gmail.com');
+  const csvRows = parseCsvRecords('\uFEFFid,empresa,email\n1,"Empresa, S.A.",info@empresa.com.ar\n2,Organismo,compras@anmac.gob.ar\n3,Invalido,-@gmail.com');
   assert.equal(csvRows.length, 3);
+  assert.equal(csvRows[0].id, '1');
 
   const snapshot = buildBiWarehouseSnapshot({
     localProspects: [

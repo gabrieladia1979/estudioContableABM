@@ -79,7 +79,8 @@ export function getGroundedConsultationContext(topicId = 'general') {
 
 export function buildQualifiedMessage(topic, answers = {}, utmSource = '') {
   const clean = key => String(answers[key] || '').replace(/[\r\n]+/g, ' ').trim().slice(0, 140);
-  const utmTag = utmSource ? ` (Origen: ${utmSource})` : '';
+  const safeUtm = String(utmSource || '').replace(/[^\w.\-\s]/g, '').trim().slice(0, 40);
+  const utmTag = safeUtm ? ` (Origen: ${safeUtm})` : '';
 
   switch (topic?.id) {
     case 'monotributo': {
