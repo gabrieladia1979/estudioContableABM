@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T16:05:29.407339Z",
+  "generatedAt": "2026-12-16T20:22:34.608Z",
   "ssotSummary": {
-    "totalUniqueAccounts": 7139,
+    "totalUniqueAccounts": 7030,
     "verifiedLocalAccounts": 56,
-    "recoveredBounceAccounts": 109,
+    "recoveredBounceAccounts": 0,
     "cleanHistoricalBacklog": 6974,
     "dlqPendingCount": 0,
     "crmTrackedOpportunities": 0
@@ -12,12 +12,12 @@
   "funnel": [
     {
       "step": "1. Universo SSOT Depurado",
-      "count": 7139,
+      "count": 7030,
       "note": "Cuentas B2B únicas deduplicadas y filtradas por calidad/dominio"
     },
     {
       "step": "2. Prospectos Locales + Recuperados Activos",
-      "count": 165,
+      "count": 56,
       "note": "Comuna 4/5 + rebotes corregidos con fuente web verificada"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "step": "4. Contactados Efectivos (Email B2B)",
-      "count": 109,
+      "count": 0,
       "note": "Envíos confirmados con trazabilidad e idempotencia"
     },
     {
@@ -93,11 +93,11 @@
     "universeBySegment": [
       {
         "label": "Sociedades y Cooperativas",
-        "count": 3621
+        "count": 3548
       },
       {
         "label": "PyMEs, Comercios e Industrias",
-        "count": 3509
+        "count": 3473
       },
       {
         "label": "Monotributo y Profesionales",
@@ -108,10 +108,6 @@
       {
         "label": "backlog_historico",
         "count": 6974
-      },
-      {
-        "label": "contactado",
-        "count": 109
       },
       {
         "label": "borrador_listo",
@@ -137,8 +133,8 @@
     "ragGroundingReady": true
   },
   "dataQuality": {
-    "totalInspected": 7410,
-    "qualityScore": 99.23,
+    "totalInspected": 7301,
+    "qualityScore": 99.22,
     "passedHardAssertions": true,
     "counters": {
       "invalidEmails": 57,
@@ -158,25 +154,25 @@
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: mlmaccari@bienesdelestado.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: mlmaccari@bienesdelestado.gob.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: oviedo.ramiro@inta.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: oviedo.ramiro@inta.gob.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: atirachini@andis.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: atirachini@andis.gob.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: compras@anmac.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: compras@anmac.gob.ar"
       },
       {
         "severity": "high",
@@ -200,43 +196,43 @@
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: orosato@inti.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: orosato@inti.gob.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: sabdiaz3@abc.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: sabdiaz3@abc.gob.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: ciie004@abc.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: ciie004@abc.gob.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: iie004@abc.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: iie004@abc.gob.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: pcarrasc@tandar.cnea.gov.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: pcarrasc@tandar.cnea.gov.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: direccion-pteperon@ms.gba.gov.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: direccion-pteperon@ms.gba.gov.ar"
       },
       {
         "severity": "medium",
         "source": "base_pendiente_csv",
         "rule": "B2B_DOMAIN_POLICY",
-        "detail": "Dominio estatal excluido de prospección comercial B2B: czanzottera@mincyt.gob.ar"
+        "detail": "Dominio estatal excluible de prospección comercial B2B: czanzottera@mincyt.gob.ar"
       }
     ]
   },
