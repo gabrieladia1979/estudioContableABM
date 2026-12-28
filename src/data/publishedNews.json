@@ -1,5 +1,37 @@
 [
   {
+    "id": "76924fd9f97e2079facc1971",
+    "slug": "76924fd9f97e2079facc1971",
+    "title": "Viajes al exterior: lo que tenés que saber",
+    "summary": "Novedades en materia de finanzas: qué informó la fuente de referencia y qué aspectos revisar según tu actividad.",
+    "sections": [
+      {
+        "heading": "Qué se informó oficialmente",
+        "text": "De acuerdo con la publicación de referencia (Viajes al exterior: lo que tenés que saber), se informaron novedades vinculadas con finanzas: Respondemos las principales preguntas que se hacen los viajeros ¿Qué pasa si...… viajo al exterior, tengo que completar algún formulario?Todo viajero deberá declarar y exhibir ante el servicio aduanero los bienes originarios de terceros países que lleves como parte del equipaje acompañado con anterioridad a su salida, para así evitar el pago de los tributos que gravan la importación para consumo al momento del regreso."
+      },
+      {
+        "heading": "A quiénes alcanza esta novedad",
+        "text": "Resulta útil para contribuyentes, profesionales y pymes que operan con billeteras, cobranzas o movimientos financieros alcanzados por regímenes informativos."
+      },
+      {
+        "heading": "Recomendaciones prácticas del estudio",
+        "text": "Conviene reunir la documentación del período, verificar el estado en las plataformas oficiales y consultar con el estudio antes del próximo vencimiento para evaluar cómo impacta en tu caso particular."
+      }
+    ],
+    "category": "Finanzas",
+    "service": "asesoramiento-tributario",
+    "publishedAt": "2026-12-28T21:37:19.019Z",
+    "reviewedAt": null,
+    "author": "ABM Estudio Contable",
+    "sources": [
+      {
+        "title": "Viajes al exterior: lo que tenés que saber",
+        "url": "https://servicioscf.arca.gob.ar/publico/sitio/contenido/novedad/ver.aspx?id=6037",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "2cf411818b6e691ccdca84ad",
     "slug": "2cf411818b6e691ccdca84ad",
     "title": "Casas Particulares: ARCA incorpora el Certificado Digital de Ingresos Laborales",

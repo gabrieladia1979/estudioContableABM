@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-16T20:22:34.608Z",
+  "generatedAt": "2026-12-28T21:37:24.978Z",
   "ssotSummary": {
     "totalUniqueAccounts": 7030,
     "verifiedLocalAccounts": 56,
@@ -120,20 +120,20 @@
     ]
   },
   "contentAndAiReadiness": {
-    "publishedArticlesCount": 27,
+    "publishedArticlesCount": 28,
     "instagramKitsCount": 12,
     "articlesByCategory": {
+      "Finanzas": 2,
       "Sueldos": 8,
       "Impuestos": 9,
       "Actualidad": 5,
       "Pymes": 1,
-      "Monotributo": 3,
-      "Finanzas": 1
+      "Monotributo": 3
     },
     "ragGroundingReady": true
   },
   "dataQuality": {
-    "totalInspected": 7301,
+    "totalInspected": 7302,
     "qualityScore": 99.22,
     "passedHardAssertions": true,
     "counters": {
